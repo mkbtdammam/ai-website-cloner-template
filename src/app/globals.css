@@ -128,3 +128,260 @@
     @apply font-sans;
   }
 }
+
+@layer components {
+  .clone-root {
+    background-color: #1f2025;
+  }
+
+  .clone-map-frame {
+    position: relative;
+    margin: 8px;
+    min-height: calc(100vh - 16px);
+    border-radius: 18px;
+    overflow: hidden;
+    background-image: url("/images/plotportal-reference.png");
+    background-size: cover;
+    background-position: center top;
+    box-shadow: inset 0 -120px 120px rgba(10, 10, 10, 0.75);
+  }
+
+  .clone-topbar {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    left: 12px;
+    z-index: 20;
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    gap: 10px;
+    align-items: center;
+    padding: 10px 14px;
+    border-radius: 18px;
+    background: linear-gradient(90deg, rgba(43, 37, 29, 0.95), rgba(22, 20, 19, 0.95));
+    border: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  .clone-brand {
+    font-size: 34px;
+    line-height: 1;
+    font-weight: 500;
+  }
+
+  .clone-top-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .clone-top-btn {
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    background: rgba(255, 255, 255, 0.08);
+    color: #f6f3ee;
+    padding: 9px 14px;
+    font-size: 14px;
+    white-space: nowrap;
+  }
+
+  .clone-top-btn:hover {
+    background: rgba(255, 255, 255, 0.17);
+  }
+
+  .clone-bottombar {
+    position: absolute;
+    bottom: 18px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(920px, calc(100% - 28px));
+    z-index: 20;
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    border-radius: 20px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(12px);
+    background: rgba(25, 23, 21, 0.78);
+  }
+
+  .clone-bottom-btn {
+    padding: 14px 8px;
+    border-left: 1px solid rgba(255, 255, 255, 0.07);
+    font-size: 24px;
+    color: #f1eee8;
+  }
+
+  .clone-bottom-btn:first-child {
+    border-left: 0;
+  }
+
+  .clone-bottom-btn:hover {
+    background: rgba(255, 255, 255, 0.1);
+  }
+
+  .clone-plot-trigger {
+    position: absolute;
+    top: 31%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 44px;
+    height: 44px;
+    border-radius: 999px;
+    font-size: 23px;
+    background: rgba(70, 68, 66, 0.9);
+    z-index: 18;
+  }
+
+  .clone-panel {
+    position: absolute;
+    top: 84px;
+    right: 14px;
+    z-index: 30;
+    width: min(460px, calc(100% - 20px));
+    background: #f3f3f3;
+    color: #161616;
+    border-radius: 22px;
+    padding: 18px;
+  }
+
+  .clone-panel-title {
+    font-size: 34px;
+    margin: 0 0 8px 0;
+  }
+
+  .clone-panel-status {
+    display: inline-block;
+    margin: 0 0 14px 0;
+    font-size: 22px;
+    color: #2d7e1d;
+  }
+
+  .clone-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    margin-bottom: 16px;
+  }
+
+  .clone-grid > div {
+    border-radius: 12px;
+    padding: 10px;
+    background: #e7e7e7;
+    font-size: 20px;
+  }
+
+  .clone-cta-list {
+    display: grid;
+    gap: 10px;
+  }
+
+  .clone-cta {
+    background: #111;
+    color: #fff;
+    border-radius: 12px;
+    padding: 10px;
+    font-size: 20px;
+  }
+
+  .clone-modal {
+    position: absolute;
+    z-index: 40;
+    top: 18%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(560px, calc(100% - 26px));
+    background: #f2f2f2;
+    color: #141414;
+    border-radius: 24px;
+    padding: 18px;
+    display: grid;
+    gap: 10px;
+  }
+
+  .clone-small-modal {
+    width: min(420px, calc(100% - 26px));
+  }
+
+  .clone-input {
+    width: 100%;
+    border-radius: 12px;
+    border: 1px solid #d6d6d6;
+    background: #fff;
+    padding: 10px 12px;
+    font-size: 20px;
+  }
+
+  .clone-textarea {
+    min-height: 94px;
+    resize: none;
+  }
+
+  .clone-submit {
+    border-radius: 14px;
+    padding: 12px;
+    color: #fff;
+    background: #1b1b1b;
+    font-size: 22px;
+  }
+
+  .clone-doc-btn {
+    border-radius: 10px;
+    border: 1px solid #dadada;
+    padding: 10px;
+    background: #fff;
+    font-size: 19px;
+    text-align: right;
+  }
+
+  .clone-share-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+
+  .clone-close {
+    justify-self: start;
+    border-radius: 999px;
+    width: 36px;
+    height: 36px;
+    border: 1px solid #ddd;
+    background: #fff;
+    font-size: 25px;
+    line-height: 1;
+  }
+
+  @media (max-width: 900px) {
+    .clone-brand {
+      font-size: 22px;
+    }
+
+    .clone-top-btn {
+      font-size: 12px;
+      padding: 8px 10px;
+    }
+
+    .clone-bottom-btn {
+      font-size: 14px;
+      padding: 10px 4px;
+    }
+
+    .clone-panel-title {
+      font-size: 24px;
+    }
+
+    .clone-grid > div {
+      font-size: 15px;
+    }
+
+    .clone-cta {
+      font-size: 15px;
+    }
+
+    .clone-input,
+    .clone-submit,
+    .clone-doc-btn {
+      font-size: 15px;
+    }
+  }
+}
